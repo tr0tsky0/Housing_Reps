@@ -1,6 +1,7 @@
 ## Interface: 120105
 ## Title: Housing Reputations
 ## Notes: Shows reputations that grant housing rewards
+## Category: Housing
 ## Author: tr0tsky
 ## Version: 1.6.7
 ## SavedVariables: HousingRepsDB
@@ -16,6 +17,7 @@ Locales\ruRU.lua
 Locales\zhCN.lua
 Locales\zhTW.lua
 DiscordLink.lua
+AboutPage.lua
 data.lua
 ui.lua
 HousingReps.lua

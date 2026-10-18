@@ -195,8 +195,8 @@ frame.title:SetText(L["Housing Reputations"])
 local close = CreateFrame("Button", nil, frame, "UIPanelCloseButton")
 close:SetPoint("TOPRIGHT", -5, -5)
 
-local discord = HR.CreateDiscordButton(frame)
-discord:SetPoint("RIGHT", close, "LEFT", -2, 0)
+-- The addon's entry in Options > AddOns: version, Discord and the author's other addons.
+HR.RegisterAboutPage()
 
 -- Checkbox state comes from SavedVariables, which don't exist yet while this file
 -- runs. Always go through the live HousingRepsDB table (never a cached local), and
