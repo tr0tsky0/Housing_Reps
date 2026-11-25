@@ -6,6 +6,7 @@
 ## Version: 1.6.7
 ## SavedVariables: HousingRepsDB
 
+ErrorTag.lua
 locales.lua
 Locales\deDE.lua
 Locales\esES.lua
