@@ -1,9 +1,9 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Housing Reputations
 ## Notes: Shows reputations that grant housing rewards
 ## Category: Housing
 ## Author: tr0tsky
-## Version: 1.6.7
+## Version: 1.6.8
 ## SavedVariables: HousingRepsDB
 
 ErrorTag.lua
